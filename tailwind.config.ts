@@ -9,7 +9,14 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['var(--font-inter)'],
+        sans: ['var(--font-jakarta)'],
+        mono: ['var(--font-inter)'],
+      },
+      colors: {
+        brand: {
+          rose: '#f43f5e',
+          orange: '#fb923c',
+        },
       },
     },
   },
